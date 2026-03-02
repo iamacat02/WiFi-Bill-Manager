@@ -48,9 +48,9 @@
 | :---------------------------------------: | :----------------------------------------: | :--------------------------------------: |
 | <img src="images/login.jpg" width="200"/> | <img src="images/signup.jpg" width="200"/> | <img src="images/home.jpg" width="200"/> |
 
-|                   Client                   |                   Profile                   |                   Analytics                   |
+|                   Client                   |                   Analytics                 |                   Profile                    |
 | :----------------------------------------: | :-----------------------------------------: | :-------------------------------------------: |
-| <img src="images/client.jpg" width="200"/> | <img src="images/profile.jpg" width="200"/> | <img src="images/analytics.jpg" width="200"/> |
+| <img src="images/client.jpg" width="200"/> | <img src="images/analytics.jpg" width="200"/> | <img src="images/profile.jpg" width="200"/> |
 
 </div>
 
@@ -80,37 +80,6 @@ Before running the project, ensure you have the following installed:
 - **Dart SDK** (3.x or later)
 - **Android SDK** / **Xcode** (for iOS)
 - **Supabase Account** (Free tier works)
-
-### Installation
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/yourusername/wifi-bill-manager.git
-   cd wifi-bill-manager
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   flutter pub get
-   ```
-
-3. **Configure Supabase:**
-   - Create a new project at [Supabase](https://supabase.com)
-   - Create the required tables (see Database Schema below)
-   - Copy your Supabase URL and Anon Key
-
-4. **Update configuration:**
-   - Navigate to `lib/core/constants/`
-   - Update `supabase_config.dart` with your credentials
-
-5. **Run the app:**
-   ```bash
-   flutter run
-   ```
-
----
 
 ## 🗄️ Supabase Database Schema
 
