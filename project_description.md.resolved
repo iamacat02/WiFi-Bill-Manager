@@ -1,0 +1,44 @@
+# WiFi Bill Manager - Flutter
+
+**WiFi Bill Manager** is a high-performance, professional-grade mobile application designed to simplify the management of WiFi/ISP services. Built with **Flutter**, **GetX**, and **Supabase**, it provides ISP owners with a centralized platform to track clients, manage billing, and analyze financial performance in real-time.
+
+---
+
+### 🔥 Key Features
+
+#### 📊 Intelligent Dashboard & Analytics
+- **Financial Overview**: Instant visibility into total expected revenue, actual collections, and outstanding dues.
+- **Collection Efficiency**: Modern charts that track your business growth and revenue capture rate.
+- **Client Breakdown**: Analyze your business with detailed status reports (Paid vs. Unpaid clients).
+
+#### 👥 Advanced Client Management
+- **Detailed Profiles**: Store subscriber info including names, IP/MAC addresses, and package details.
+- **Simplified Tracking**: Quickly add, edit, or remove clients with a streamlined UI.
+- **Joining History**: Keep track of when users joined your service to manage renewals effectively.
+
+#### 🧾 Professional Billing System
+- **Payment Tracking**: Mark bills as Paid, Unpaid, or Partially Paid.
+- **History Logs**: Access complete payment histories for individual clients to resolve disputes easily.
+- **Smart Reminders**: Identify outstanding payments at a glance.
+
+#### ⚙️ Modern UX & Global Readiness
+- **Multi-language Support**: Fully localized in **English** and **Bengali (বাংলা)**.
+- **Theming**: Premium **Dark Mode** and **Light Mode** support to suit user preferences.
+- **Automatic Updates**: Built-in system that checks for the latest version on GitHub at startup, ensuring all users stay current.
+- **Secure Authentication**: Robust login system with Email/Password and **Google Sign-In** powered by Supabase.
+
+---
+
+### 🛠️ Technology Stack
+- **Framework**: Flutter (Dart)
+- **State Management**: GetX (High performance & low boilerplate)
+- **Database & Auth**: Supabase (PostgreSQL engine)
+- **Local Storage**: GetStorage
+- **Networking**: HTTP, GitHub API
+- **Internationalization**: GetX translations
+- **Animations**: Flutter Material 3 design system
+
+---
+
+### 🚀 Purpose
+Designed specifically for small to medium-sized ISP businesses, this app replaces manual bookkeeping and complex spreadsheets with a fast, secure, and user-friendly mobile experience. Focus on growing your business while **WiFi Bill Manager** handles the records.
